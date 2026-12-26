@@ -19,11 +19,24 @@ SQL analysis), a
 downloadable one-page CV, and contact links. Fictional sample data is always
 labelled.
 
+## Screenshot
+
+![Portfolio homepage](assets/portfolio-home.jpg)
+
+## Features
+
+- Responsive, mobile-first layout with light/dark themes and reduced-motion support
+- Project case studies with genuine screenshots and clearly labelled fictional data
+- Downloadable one-page CV and contact links
+- SEO and social metadata, sitemap, robots file and security headers
+- No frameworks, no external assets, no trackers
+
 ## Sections
 
-Cover banner · Hero with professional photo · Introduction · Education ·
-Leadership · Skills & technologies · Featured projects with case studies ·
-Professional interests & languages · CV download · Contact · Footer
+Hero with professional photo · Truthful metrics · Projects with
+Problem/Solution/Result case studies · About · Skills · Education,
+leadership & achievement timeline · Featured repositories · Direction and
+languages · One-page CV · Contact · Footer
 
 ## Projects presented
 
@@ -84,6 +97,14 @@ Deployed to the existing Cloudflare Pages project `ahmed-saeed-portfolio`
 from Ahmed's personal website project. To update: edit the source here, test
 locally, upload the same files as a new deployment to that Pages project, and
 commit the identical source to this repository so they stay synchronised.
+
+## Future improvements
+
+Realistic next learning steps, not yet implemented:
+
+- Add automated accessibility and link checks to the publishing routine
+- Deepen each project case study as the underlying projects grow
+- Practise performance budgeting and image optimisation further
 
 ## AI assistance disclosure
 

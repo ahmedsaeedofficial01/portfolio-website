@@ -9,6 +9,8 @@ the UIMS Boys Team, based in Islamabad, Pakistan.
 This repository is the **synchronized source of the deployed Cloudflare
 website** — the files here are the files served at the live domain.
 
+![Professional portfolio website screenshot](assets/portfolio-screenshot.png)
+
 ## Overview
 
 The portfolio positions Ahmed at the intersection of business administration,

@@ -6,7 +6,7 @@ the UIMS Boys Team, based in Islamabad, Pakistan.
 
 **Live site (Cloudflare Pages):** https://ahmed-saeed-portfolio.pages.dev
 
-This repository is the **synchronized source of the deployed Cloudflare
+This repository is the **synchronised source of the deployed Cloudflare
 website** — the files here are the files served at the live domain.
 
 ## Overview
@@ -82,7 +82,7 @@ Deployed to the existing Cloudflare Pages project `ahmed-saeed-portfolio`
 (direct upload) at https://ahmed-saeed-portfolio.pages.dev. This is separate
 from Ahmed's personal website project. To update: edit the source here, test
 locally, upload the same files as a new deployment to that Pages project, and
-commit the identical source to this repository so they stay synchronized.
+commit the identical source to this repository so they stay synchronised.
 
 ## AI assistance disclosure
 

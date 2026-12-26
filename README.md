@@ -13,8 +13,9 @@ website** — the files here are the files served at the live domain.
 
 The portfolio positions Ahmed at the intersection of business administration,
 business analytics (advanced Excel), student leadership and digital
-technologies. It presents Ahmed's education, leadership, skills, four practical
-projects (dashboard screenshot, real terminal output, live calculator demo), a
+technologies. It presents Ahmed's education, leadership, skills, five practical
+projects (dashboard screenshot, real terminal output, live calculator demo,
+SQL analysis), a
 downloadable one-page CV, and contact links. Fictional sample data is always
 labelled.
 
@@ -26,9 +27,10 @@ Professional interests & languages · CV download · Contact · Footer
 
 ## Projects presented
 
-- [Excel Sales Dashboard](https://github.com/ahmedsaeedofficial01/excel-sales-dashboard) — 1,316 fictional orders, formula-driven KPIs and analysis
+- [Excel Sales Dashboard](https://github.com/ahmedsaeedofficial01/excel-sales-dashboard) — 1,316 fictional orders, formula-driven KPIs, native PivotTables and analysis
 - [Python Data Cleaning Tool](https://github.com/ahmedsaeedofficial01/python-data-cleaning-tool) — CSV/Excel cleaning CLI, 19 unit tests
 - [JavaScript Business Calculator](https://github.com/ahmedsaeedofficial01/javascript-business-calculator) — 7 calculators, [live demo](https://ahmedsaeedofficial01.github.io/javascript-business-calculator/), 21 tests
+- [SQL Sales Analysis](https://github.com/ahmedsaeedofficial01/sql-sales-analysis) — fictional retail database, 10 SQL queries, 17 tests
 - This portfolio website
 
 ## Technologies

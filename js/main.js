@@ -35,3 +35,23 @@
     year.textContent = String(new Date().getFullYear());
   }
 })();
+
+// Subtle scroll reveal, only when motion is welcome.
+(function () {
+  "use strict";
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (!("IntersectionObserver" in window)) return;
+  var targets = document.querySelectorAll(".section .card, .section .project, .timeline-item, .language-list li");
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  targets.forEach(function (el) {
+    el.classList.add("reveal");
+    observer.observe(el);
+  });
+})();

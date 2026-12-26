@@ -9,8 +9,6 @@ the UIMS Boys Team, based in Islamabad, Pakistan.
 This repository is the **synchronized source of the deployed Cloudflare
 website** — the files here are the files served at the live domain.
 
-![Professional portfolio website screenshot](assets/portfolio-screenshot.png)
-
 ## Overview
 
 The portfolio positions Ahmed at the intersection of business administration,
@@ -61,6 +59,8 @@ portfolio-website/
 │   ├── cover.jpg              # Cover banner
 │   ├── og-image.jpg           # Social sharing preview (1200x630)
 │   ├── excel-dashboard.jpg    # Genuine dashboard screenshot
+│   ├── js-calculator.jpg      # Genuine calculator screenshot
+│   ├── portfolio-home.jpg     # Genuine homepage screenshot
 │   ├── favicon.svg
 │   └── Ahmed-Saeed-CV.pdf     # One-page CV
 ├── css/

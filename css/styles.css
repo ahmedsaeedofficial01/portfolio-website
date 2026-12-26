@@ -266,3 +266,5 @@ h3 { color: var(--navy); margin: 0 0 0.55rem; line-height: 1.3; }
 .terminal { overflow: hidden; max-width: 100%; }
 .terminal pre { max-width: 100%; }
 .nav-toggle { min-width: 48px; min-height: 48px; }
+.screenshot-link { display: block; border-radius: inherit; cursor: zoom-in; }
+.screenshot-link:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }

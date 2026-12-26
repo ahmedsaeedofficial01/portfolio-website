@@ -55,3 +55,26 @@
     observer.observe(el);
   });
 })();
+
+// Active-section highlight in sticky nav.
+(function () {
+  "use strict";
+  if (!("IntersectionObserver" in window)) return;
+  var links = {};
+  document.querySelectorAll(".site-nav a[href^='#']").forEach(function (a) {
+    links[a.getAttribute("href").slice(1)] = a;
+  });
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting && links[entry.target.id]) {
+        Object.values(links).forEach(function (a) { a.classList.remove("active"); a.removeAttribute("aria-current"); });
+        links[entry.target.id].classList.add("active");
+        links[entry.target.id].setAttribute("aria-current", "true");
+      }
+    });
+  }, { rootMargin: "-40% 0px -55% 0px" });
+  Object.keys(links).forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) observer.observe(el);
+  });
+})();

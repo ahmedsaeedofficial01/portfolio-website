@@ -13,7 +13,8 @@
   --shadow: 0 10px 30px rgba(10, 31, 68, 0.08);
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+section[id] { scroll-margin-top: 96px; }
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -38,7 +39,7 @@ a:hover { color: var(--gold); }
 /* Header */
 .site-header {
   position: sticky; top: 0; z-index: 50;
-  background: rgba(255,255,255,0.96);
+  background: #ffffff;
   border-bottom: 1px solid var(--border);
 }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.8rem 0; }
@@ -222,7 +223,7 @@ h3 { color: var(--navy); margin: 0 0 0.55rem; line-height: 1.3; }
     --muted: #a9bad6; --border: #24365c; --navy: #dbe7ff; --navy-2: #b9cdf2;
     --gold: #e3c56b; --gold-soft: #2a2410; --shadow: 0 10px 30px rgba(0,0,0,0.35);
   }
-  .site-header { background: rgba(11,21,38,0.97); }
+  .site-header { background: #0b1526; }
   .brand, h1, h2, h3, .hero-proof strong, .language-list strong, .calc-title, .case-study summary { color: #eef3ff; }
   .monogram { background: #16305f; }
   .button { background: transparent; color: #e8eefb; border-color: #8fa9d4; }
@@ -268,3 +269,7 @@ h3 { color: var(--navy); margin: 0 0 0.55rem; line-height: 1.3; }
 .nav-toggle { min-width: 48px; min-height: 48px; }
 .screenshot-link { display: block; border-radius: inherit; cursor: zoom-in; }
 .screenshot-link:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+/* Skills grid: cards stretch to equal height within each row */
+.skills-grid { align-items: stretch; }
+.skills-grid .card { height: 100%; }

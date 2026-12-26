@@ -26,7 +26,7 @@ A technical portfolio needs one clear place that shows who Ahmed is, what he can
 
 ## Screenshot or demo
 
-Live demo: https://ahmedsaeedofficial01.github.io/portfolio-website/ The site can be previewed locally by opening `index.html` in a browser.
+A live demo link will be added after deployment is approved and verified. The site can be previewed locally by opening `index.html` in a browser.
 
 ## Installation or setup
 
@@ -78,4 +78,4 @@ Developed with AI assistance. Ahmed defined the requirements and identity bounda
 
 ## License
 
-No license has been selected yet.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.

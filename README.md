@@ -1,81 +1,93 @@
-# Professional Portfolio Website
+# Professional Portfolio Website — Ahmed Saeed
 
-A clean, responsive portfolio website for Ahmed Saeed, a BBA student at Pir Mehr Ali Shah Arid Agriculture University Rawalpindi (PMAS-AAUR) who is exploring AI-assisted development, web technologies and data analytics.
+Premium professional portfolio for **Ahmed Saeed**, BBA student at Pir Mehr Ali
+Shah Arid Agriculture University Rawalpindi (PMAS-AAUR) and Chief Proctor of
+the UIMS Boys Team, based in Islamabad, Pakistan.
+
+**Live site (Cloudflare Pages):** https://ahmed-saeed-portfolio.pages.dev
+
+This repository is the **synchronized source of the deployed Cloudflare
+website** — the files here are the files served at the live domain.
 
 ## Overview
 
-This project presents Ahmed's business background, student leadership, verified skills and tools, current learning goals, and a roadmap of planned technical projects. It is intentionally honest about project status: planned projects are labelled as planned and are linked only when they are created, documented and tested.
+The portfolio positions Ahmed at the intersection of business administration,
+business analytics (advanced Excel), student leadership and digital
+technologies. It presents verified education, leadership, skills at their true
+level, three practical projects with genuine evidence (dashboard screenshot,
+real terminal output, live calculator demo), a downloadable one-page CV, and
+contact links. No grades, certifications, clients, testimonials or results are
+invented; fictional sample data is always labelled.
 
-## Problem it solves
+## Sections
 
-A technical portfolio needs one clear place that shows who Ahmed is, what he can already do, what he is learning, and what he is building next — without mixing his professional and technical identity with personal social-media content.
+Cover banner · Hero with professional photo · Introduction · Education ·
+Leadership · Skills & technologies · Featured projects with case studies ·
+Professional interests & languages · CV download · Contact · Footer
 
-## Features
+## Projects presented
 
-- Responsive single-page layout for desktop and mobile
-- About section covering BBA studies and student leadership
-- Skills grouped into web/workflow, business/data, and currently learning
-- Project roadmap with honest status labels
-- GitHub and LinkedIn contact links
-- No JavaScript dependency and no external assets
+- [Excel Sales Dashboard](https://github.com/ahmedsaeedofficial01/excel-sales-dashboard) — 1,316 fictional orders, formula-driven KPIs and analysis
+- [Python Data Cleaning Tool](https://github.com/ahmedsaeedofficial01/python-data-cleaning-tool) — CSV/Excel cleaning CLI, 19 unit tests
+- [JavaScript Business Calculator](https://github.com/ahmedsaeedofficial01/javascript-business-calculator) — 7 calculators, [live demo](https://ahmedsaeedofficial01.github.io/javascript-business-calculator/), 21 tests
+- This portfolio website
 
-## Technologies used
+## Technologies
 
-- HTML5
-- CSS3
+- HTML5 (semantic, accessible heading hierarchy)
+- CSS3 (responsive, mobile-first, light/dark, reduced-motion support)
+- Vanilla JavaScript (mobile navigation, progressive enhancement only)
+- Cloudflare Pages (hosting, `_headers` security headers)
+- SEO: canonical URL, Open Graph/Twitter cards, JSON-LD Person schema,
+  `sitemap.xml`, `robots.txt`, favicon
 
-## Screenshot or demo
-
-Live demo: https://ahmedsaeedofficial01.github.io/portfolio-website/ The site can be previewed locally by opening `index.html` in a browser.
-
-## Installation or setup
-
-No installation is required.
-
-1. Download or clone this repository.
-2. Open `index.html` in any modern web browser.
-
-Optionally, serve the folder with a local static server:
-
-```bash
-python -m http.server 8000
-```
-
-Then open `http://localhost:8000`.
-
-## How to use
-
-Edit `index.html` to update the content and `css/styles.css` to update the design. Update project status labels as projects are completed, and add links only to genuine, tested work.
+No frameworks, no external assets, no trackers.
 
 ## Project structure
 
 ```text
 portfolio-website/
 ├── index.html
+├── 404.html
 ├── README.md
-├── .gitignore
-└── css/
-    └── styles.css
+├── LICENSE
+├── _headers
+├── robots.txt
+├── sitemap.xml
+├── assets/
+│   ├── ahmed-saeed.jpg        # Professional photo
+│   ├── cover.jpg              # Cover banner
+│   ├── og-image.jpg           # Social sharing preview (1200x630)
+│   ├── excel-dashboard.jpg    # Genuine dashboard screenshot
+│   ├── favicon.svg
+│   └── Ahmed-Saeed-CV.pdf     # One-page CV
+├── css/
+│   └── styles.css
+└── js/
+    └── main.js
 ```
 
-## What I learned
+## Run locally
 
-- Structuring a semantic, accessible HTML page
-- Building a responsive layout with modern CSS
-- Presenting skills honestly, separating verified skills from learning goals
-- Documenting a project for other developers and visitors
+```bash
+python -m http.server 8000
+# then open http://localhost:8000
+```
 
-## Limitations and future improvements
+## Deployment
 
-- Add an authentic professional photograph when available
-- Add project screenshots and live links as projects are completed
-- Add a contact form only with a verified, privacy-safe setup
-- Consider a custom domain and deployment after the portfolio projects are ready
+Deployed to the existing Cloudflare Pages project `ahmed-saeed-portfolio`
+(direct upload) at https://ahmed-saeed-portfolio.pages.dev. This is separate
+from Ahmed's personal website project. To update: edit the source here, test
+locally, upload the same files as a new deployment to that Pages project, and
+commit the identical source to this repository so they stay synchronized.
 
 ## AI assistance disclosure
 
-Developed with AI assistance. Ahmed defined the requirements and identity boundaries, and the implementation and documentation were reviewed against his verified background and skills. Planned projects are not presented as completed work.
+Developed with AI assistance. Ahmed defined the requirements, positioning and
+honesty rules (verified facts only, fictional data labelled, proficiency never
+exaggerated) and approved the published content.
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+MIT — see [LICENSE](LICENSE).

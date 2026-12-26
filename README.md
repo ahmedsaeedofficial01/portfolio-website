@@ -26,7 +26,7 @@ A technical portfolio needs one clear place that shows who Ahmed is, what he can
 
 ## Screenshot or demo
 
-A live demo link will be added after deployment is approved and verified. The site can be previewed locally by opening `index.html` in a browser.
+Live demo: https://ahmedsaeedofficial01.github.io/portfolio-website/ The site can be previewed locally by opening `index.html` in a browser.
 
 ## Installation or setup
 

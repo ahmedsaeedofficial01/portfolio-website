@@ -13,11 +13,10 @@ website** — the files here are the files served at the live domain.
 
 The portfolio positions Ahmed at the intersection of business administration,
 business analytics (advanced Excel), student leadership and digital
-technologies. It presents verified education, leadership, skills at their true
-level, three practical projects with genuine evidence (dashboard screenshot,
-real terminal output, live calculator demo), a downloadable one-page CV, and
-contact links. No grades, certifications, clients, testimonials or results are
-invented; fictional sample data is always labelled.
+technologies. It presents Ahmed's education, leadership, skills, four practical
+projects (dashboard screenshot, real terminal output, live calculator demo), a
+downloadable one-page CV, and contact links. Fictional sample data is always
+labelled.
 
 ## Sections
 
@@ -87,8 +86,7 @@ commit the identical source to this repository so they stay synchronised.
 ## AI assistance disclosure
 
 Developed with AI assistance. Ahmed defined the requirements, positioning and
-honesty rules (verified facts only, fictional data labelled, proficiency never
-exaggerated) and approved the published content.
+honesty rules (fictional data labelled, proficiency stated honestly) and approved the published content.
 
 ## License
 
